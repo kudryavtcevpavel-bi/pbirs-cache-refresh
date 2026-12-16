@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Privacy Policy — Power BI RS Cache Refresh</title><style>html{color-scheme:light dark}body{padding:24px;font:15px/1.65 system-ui,sans-serif;margin:0;background:#18191b;color:#e8e9eb}main{max-width:850px;margin:auto}h1{font-size:26px;line-height:1.3}h2{font-size:18px;margin-top:28px}a{color:#91efb4}li{margin:6px 0}</style></head><body><main>
+<h1>Privacy Policy — Power BI RS Cache Refresh</h1>
+<p>Effective: 2026-12-16 · Version 3.0.0</p>
+<p>Power BI RS Cache Refresh is an independent browser extension for monitoring and manually triggering refresh plans on a Power BI Report Server (PBIRS) chosen by the user. It is not a Microsoft product and is not affiliated with or endorsed by Microsoft.</p>
+<h2>Data the extension handles</h2>
+<ul>
+<li>The HTTPS Report Server URL provided in Settings.</li>
+<li>Report identifiers, names, folder paths, and the locally cached report structure.</li>
+<li>Refresh plan identifiers, descriptions, schedule and status information, and refresh history returned by the configured server. Refresh plan metadata can include owner or modifying-user names if returned by Report Server. History may include timestamps, durations, result messages, and other information supplied by Report Server; these fields may incidentally contain personal or internal business information.</li>
+<li>Connection and operation errors used to show relevant status and troubleshooting information.</li>
+</ul>
+<p>The extension does not ask users for passwords or client certificate files, and does not directly read or store authentication cookies or private keys. The browser handles authentication to the Report Server according to its own configuration (including existing authentication sessions, Windows authentication or client certificates when supported by the browser and server).</p>
+<h2>Use and transfer</h2>
+<p>The extension uses these data exclusively to discover reports, show refresh status and history, run user-requested refreshes, display analytics, and support settings import/export and CSV export. Network requests are sent directly from the browser to the HTTPS server selected by the user. The browser may include its existing authentication credentials for that server.</p>
+<p>The extension has no developer-operated backend, telemetry, advertising or tracking. It does not transmit report data or settings to the extension developer, sell user data, or send those data to unrelated websites. The Report Server operator and browser provider have their own policies.</p>
+<h2>Permissions</h2>
+<ul>
+<li>Storage: saves selected reports, server settings and caches in the local extension storage of the browser profile.</li>
+<li>Optional HTTPS host access: allows the extension to communicate with the HTTPS Report Server selected by the user. Access is requested for the entered server and obsolete grants are removed when possible.</li>
+</ul>
+<h2>Storage, retention and deletion</h2>
+<p>Settings and caches are stored locally in the browser profile until changed, cleared or the extension is removed. The extension does not encrypt its local storage itself. Use an appropriately protected device and browser profile. Settings were stored in Chrome Sync in older versions; version 2.9.5 migrates them to local storage before attempting to remove the old sync entries. No new settings are written to Chrome Sync.</p>
+<p>In Settings, Privacy &amp; Storage allows users to clear the report structure cache, clear the analytics cache, or reset settings, caches and optional site permissions. Reset does not delete information held by the Report Server and does not remove files previously exported by the user. Browser limitations or policy may prevent removal of specific grants or legacy sync entries; the extension displays a warning where possible.</p>
+<p>Settings JSON and analytics CSV files are generated locally when the user chooses to export. They can contain internal URLs, report metadata and operational data. Users should store, share and delete these files in accordance with their organization&#x27;s rules.</p>
+<p>The extension does not fetch the contents of Power BI report visuals or datasets. It does not read the browser history or content of unrelated websites. It uses the Report Server catalog and refresh management API.</p>
+<h2>Contact</h2>
+<p>For privacy or security questions, use the publisher support contact shown on the extension&#x27;s Chrome Web Store listing.</p>
+<p>This policy describes the behavior of version 3.0.0. Updates will be documented here and, when required, disclosed to users.</p>
+</main></body></html>
